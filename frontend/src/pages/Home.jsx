@@ -46,11 +46,11 @@ const Home = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
                 {/* LEFT CONTENT */}
                 <div className="space-y-8">
-                    <div className="badge badge-primary badge-lg">
+                    {/* <div className="badge badge-primary badge-lg">
                         <ZapIcon className="size-4" />
                         Real-time Collaboration
 
-                    </div>
+                    </div> */}
                     <h1 className="text-5xl lg:text-7xl font-black leading-tight">
                         <span className="bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent">
                             Code Together,
@@ -90,15 +90,15 @@ const Home = () => {
                             </button>
                         </SignInButton>
 
-                        <button className="btn btn-outline btn-lg">
+                        {/* <button className="btn btn-outline btn-lg">
                             <VideoIcon className="size-5" />
                             Watch Demo
-                        </button>
+                        </button> */}
 
                     </div>
 
                     {/* STATS */}
-                    <div className="stats stats-vertical lg:stats-horizontal bg-base-100 shadow-lg" >
+                    {/* <div className="stats stats-vertical lg:stats-horizontal bg-base-100 shadow-lg" >
                         <div className="stat">
                             <div className="stat-value text-primary">10K+</div>
                             <div className="stat-title">Active Users</div>
@@ -113,7 +113,7 @@ const Home = () => {
                             <div className="stat-title">Active Users</div>
                         </div>
 
-                    </div>
+                    </div> */}
 
                 </div>
 
@@ -181,7 +181,7 @@ const Home = () => {
                     </div>
                     <h3 className="card-title">Easy Collaboration</h3>
                     <p className="text-base-content/70">
-                    Share youe screen, discuss solutions, and learn from each other in real-time</p>
+                    Share your screen, discuss solutions, and learn from each other in real-time</p>
 
                 </div>
 

@@ -1,9 +1,7 @@
-// Code Execution Engine powered by Judge0 CE API
-// Fast, reliable, supports C++, JavaScript, Python, Java without authentication errors
 
 const JUDGE0_API = "https://ce.judge0.com";
 
-// Language IDs for Judge0 CE
+
 const LANGUAGE_IDS = {
     javascript: 93, // Node.js 18.15.0
     python: 71,     // Python 3.8.1
@@ -11,7 +9,7 @@ const LANGUAGE_IDS = {
     cpp: 54,        // C++ (GCC 9.2.0)
 };
 
-// Safe UTF-8 Base64 encoding for browser
+
 function toBase64(str) {
     try {
         return btoa(unescape(encodeURIComponent(str || "")));
@@ -20,7 +18,7 @@ function toBase64(str) {
     }
 }
 
-// Safe UTF-8 Base64 decoding for browser
+
 function fromBase64(b64) {
     if (!b64) return "";
     try {
@@ -34,12 +32,7 @@ function fromBase64(b64) {
     }
 }
 
-/**
- * Executes source code in the given language
- * @param {string} language - 'javascript' | 'python' | 'java' | 'cpp'
- * @param {string} code - source code to execute
- * @returns {Promise<{success: boolean, output?: string, error?: string}>}
- */
+
 export const executeCode = async (language, code) => {
     try {
         const languageId = LANGUAGE_IDS[language];
@@ -93,7 +86,7 @@ export const executeCode = async (language, code) => {
             };
         }
 
-        // Check for execution errors (e.g. Time Limit Exceeded, Memory Limit Exceeded)
+    
         if (data.status?.id && data.status.id > 3) {
             return {
                 success: false,
